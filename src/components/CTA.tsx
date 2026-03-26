@@ -4,7 +4,8 @@ import { useNavigate } from 'react-router-dom';
 
 const CTASectionDemo = () => {
   const [selectedPlan, setSelectedPlan] = useState('volunteer');
-  const navigate = useNavigate()
+  const navigate = useNavigate();
+
   const benefits = [
     "Make a real, measurable impact",
     "Connect with a global community",
@@ -44,7 +45,7 @@ const CTASectionDemo = () => {
   ];
 
   const handleJoinNow = () => {
-    navigate('/contact-us ')
+    navigate('/contact-us');
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
@@ -57,15 +58,13 @@ const CTASectionDemo = () => {
         <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-80 h-80 bg-white rounded-full blur-3xl"></div>
       </div>
 
-      {/* Animated Pattern */}
-      <div className="absolute inset-0 opacity-5">
-        <div className="absolute inset-0" style={{
-          backgroundImage: `url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='1'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E")`,
-        }}></div>
-      </div>
+      {/* Pattern Overlay */}
+      <div className="absolute inset-0 opacity-5" style={{
+        backgroundImage: `url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='1'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E")`,
+      }}></div>
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        {/* Stats Bar */}
+        {/* Stats */}
         <div className="flex flex-wrap justify-center gap-8 md:gap-16 mb-12">
           {stats.map((stat, index) => (
             <div key={index} className="text-center">
@@ -75,7 +74,7 @@ const CTASectionDemo = () => {
           ))}
         </div>
 
-        {/* Main CTA Content */}
+        {/* Main CTA */}
         <div className="text-center mb-12">
           <div className="inline-flex items-center gap-2 bg-white/20 backdrop-blur-sm px-4 py-2 rounded-full text-white text-sm font-medium mb-6">
             <Star className="w-4 h-4 fill-white" />
@@ -89,7 +88,7 @@ const CTASectionDemo = () => {
           </p>
         </div>
 
-        {/* Action Selection Cards */}
+        {/* Action Cards */}
         <div className="max-w-4xl mx-auto mb-12">
           <div className="grid md:grid-cols-3 gap-4 mb-8">
             {actionPlans.map((plan) => {
@@ -127,7 +126,6 @@ const CTASectionDemo = () => {
             })}
           </div>
 
-          {/* Main CTA Button */}
           <div className="text-center">
             <button
               onClick={handleJoinNow}
@@ -142,7 +140,7 @@ const CTASectionDemo = () => {
           </div>
         </div>
 
-        {/* Benefits Grid */}
+        {/* Benefits */}
         <div className="max-w-3xl mx-auto">
           <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-8 border border-white/20">
             <h3 className="text-2xl font-bold text-white text-center mb-6">
@@ -158,22 +156,9 @@ const CTASectionDemo = () => {
             </div>
           </div>
         </div>
-
-        {/* Trust Indicators */}
-        {/* <div className="mt-16 text-center">
-          <p className="text-white/60 text-sm mb-6">
-            Trusted by leading organizations worldwide
-          </p>
-          <div className="flex flex-wrap justify-center items-center gap-8 opacity-50">
-            {[1, 2, 3, 4, 5].map((i) => (
-              <div key={i} className="w-24 h-12 bg-white/20 rounded-lg flex items-center justify-center backdrop-blur-sm">
-                <span className="text-white text-xs font-semibold">LOGO {i}</span>
-              </div>
-            ))}
-          </div>
-        </div> */}
       </div>
     </section>
   );
 };
+
 export default CTASectionDemo;

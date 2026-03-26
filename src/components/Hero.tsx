@@ -2,13 +2,12 @@ import { ArrowRight, Sparkles, Leaf, Cpu } from 'lucide-react';
 import image from '../public/images/two-people-sitting-on-grass.jpg'
 import { useNavigate } from 'react-router-dom';
 
-
 const taglines = [
-  'Greening the Planet Through Innovation',
-  'Smart Solutions for a Healthier Earth',
-  'Sustainability, Powered by Technology',
-  'Digital Action for a Greener Future',
-  'Every Step Greener, Every Impact Smarter'
+  'Growing Nature. Delivering Quality.',
+  'Smart Agriculture for a Better Future',
+  'Natural Products. Trusted Supply.',
+  'From Farm to Market, Seamlessly',
+  'Empowering Agriculture Through Innovation'
 ];
 
 export default function Hero() {
@@ -28,20 +27,21 @@ export default function Hero() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 relative z-10">
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           <div className="space-y-8">
+
             <div className="inline-flex items-center space-x-2 bg-white/80 backdrop-blur-sm px-4 py-2 rounded-full border border-[#009B4C]/20">
               <Sparkles className="w-4 h-4 text-[#009B4C]" />
               <span className="text-sm font-medium text-[#0A3B2E]">{randomTagline}</span>
             </div>
 
             <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold text-[#0A3B2E] leading-tight">
-              Greener solutions.{' '}
-              <span className="text-[#009B4C]">Smarter technology.</span>{' '}
-              A sustainable future for all.
+              Agronexx Nat.{' '}
+              <span className="text-[#009B4C]">Natural agriculture,</span>{' '}
+              smarter growth.
             </h1>
 
             <p className="text-lg text-gray-600 leading-relaxed max-w-2xl">
-              GreenSfera combines environmental action with digital innovation, green technology,
-              and youth-led climate solutions.
+              Agronexx Nat is committed to delivering high-quality agricultural products,
+              connecting farms to markets, and driving sustainable growth through smart solutions.
             </p>
 
             <div className="flex flex-wrap gap-4">
@@ -52,9 +52,10 @@ export default function Hero() {
                 }}
                 className="group bg-[#009B4C] text-white px-8 py-4 rounded-full text-base font-medium hover:bg-[#007A3D] transition-all hover:shadow-xl hover:shadow-[#009B4C]/30 flex items-center space-x-2"
               >
-                <span>Join Our Movement</span>
+                <span>Get in Touch</span>
                 <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
               </button>
+
               <button
                 onClick={() => {
                   navigate('/projects');
@@ -62,20 +63,22 @@ export default function Hero() {
                 }}
                 className="bg-white text-[#0A3B2E] px-8 py-4 rounded-full text-base font-medium border-2 border-[#0A3B2E] hover:bg-[#0A3B2E] hover:text-white transition-all"
               >
-                Explore Projects
+                View Products
               </button>
             </div>
 
             <div className="flex items-center space-x-8 pt-8 border-t border-gray-200">
               <div className="flex items-center space-x-2">
                 <Leaf className="w-5 h-5 text-[#009B4C]" />
-                <span className="text-sm font-medium text-gray-700">GreenTech Solutions</span>
+                <span className="text-sm font-medium text-gray-700">Natural Farming</span>
               </div>
+
               <div className="flex items-center space-x-2">
                 <Cpu className="w-5 h-5 text-[#009B4C]" />
-                <span className="text-sm font-medium text-gray-700">Digital Innovation</span>
+                <span className="text-sm font-medium text-gray-700">Smart Agri Solutions</span>
               </div>
             </div>
+
           </div>
 
           <div className="relative">
@@ -88,23 +91,24 @@ export default function Hero() {
                     <div className="w-32 h-32 mx-auto bg-white rounded-full flex items-center justify-center shadow-lg">
                       <Leaf className="w-16 h-16 text-[#009B4C]" strokeWidth={1.5} />
                     </div>
-                    <p className="text-white font-bold text-xl">Sustainability</p>
-                    <p className="text-white font-bold text-xl">Powered by Tech</p>
+                    <p className="text-white font-bold text-xl">Agriculture</p>
+                    <p className="text-white font-bold text-xl">Meets Innovation</p>
                   </div>
                 </div>
 
                 <div className="absolute -top-4 -right-4 bg-white p-4 rounded-2xl shadow-xl">
-                  <div className="text-2xl font-bold text-[#009B4C]">2022</div>
+                  <div className="text-2xl font-bold text-[#009B4C]">2026</div>
                   <div className="text-xs text-gray-600">Founded</div>
                 </div>
 
                 <div className="absolute -bottom-4 -left-4 bg-white p-4 rounded-2xl shadow-xl">
                   <div className="text-2xl font-bold text-[#009B4C]">100%</div>
-                  <div className="text-xs text-gray-600">Impact Driven</div>
+                  <div className="text-xs text-gray-600">Quality Focus</div>
                 </div>
               </div>
             </div>
           </div>
+
         </div>
       </div>
     </section>

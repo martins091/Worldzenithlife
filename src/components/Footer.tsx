@@ -18,7 +18,7 @@ export default function Footer() {
             <div className="flex items-center space-x-3 mb-4">
               <Leaf className="w-8 h-8 text-[#009B4C]" strokeWidth={1.5} />
               <div>
-                <h3 className="text-xl font-bold">GreenSfera</h3>
+                <h3 className="text-xl font-bold">Agronexx Nat</h3>
                 <p className="text-xs text-[#009B4C]">Climate-Tech Solutions</p>
               </div>
             </div>
@@ -137,8 +137,8 @@ export default function Footer() {
               </a>
             </div>
             <p className="text-white/70 text-sm">
-              <a href="mailto:info@greensfera.com" className="hover:text-white transition-colors">
-                info@greensfera.com
+              <a href="mailto:info@agronexxnat.com" className="hover:text-white transition-colors">
+                info@agronexxnat.com
               </a>
             </p>
           </div>
@@ -146,7 +146,7 @@ export default function Footer() {
 
         <div className="border-t border-white/10 pt-8 text-center">
           <p className="text-white/70 text-sm">
-            &copy; {new Date().getFullYear()} GreenSfera. All rights reserved. Develop by <a href="https://www.tinzwave.com" className='hover:underline'>Tinzwave technologies</a>.
+            &copy; {new Date().getFullYear()} Agronexx Nat. All rights reserved. Develop by <a href="https://www.tinzwave.com" className='hover:underline'>Tinzwave technologies</a>.
           </p>
         </div>
       </div>

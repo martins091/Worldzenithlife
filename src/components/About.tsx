@@ -1,13 +1,12 @@
-
 import { motion } from 'framer-motion';
 import aboutImage from '../public/images/hand-tech-background.jpg';
 import aboutImageTwo from '../public/images/plant-in-hand.jpg';
 
-
 export default function About() {
   return (
-    <div className=" bg-gray-50">
+    <div className="bg-gray-50">
       <div className="max-w-max mx-auto px-4 py-5 lg:py-20">
+        
         <motion.div
           initial={{ opacity: 0, y: 100 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -15,44 +14,79 @@ export default function About() {
           className="text-center my-8 lg:my-16"
         >
           <p className="text-sm md:text-lg max-w-4xl text-center lg:text-justify text-gray-600 font-semibold mx-auto">
-            At GreenSfera, sustainability isn’t just an option, it's the future. We develop greener solutions powered by smarter technology, helping individuals, businesses, and communities reduce their environmental impact in practical, accessible ways. As a youth-led climate-tech organization in Nigeria, we blend innovation, data insights, and community-driven action to make sustainable living a reality for everyone.
+            At Agronexx Nat, we are committed to delivering high-quality agricultural products while
+            building strong connections between farms and markets. Our focus is on natural farming,
+            efficient supply chains, and reliable distribution that supports farmers, businesses,
+            and consumers.
           </p>
 
           <p className="text-sm md:text-lg max-w-4xl text-center hidden lg:flex text-gray-600 font-semibold mx-auto">
-            Our vision is simple: a cleaner environment, smarter choices, and a sustainable future for all. Together, we’re not just imagining a better world—we’re actively building it.
+            Our vision is simple: to grow a sustainable agricultural ecosystem where quality,
+            innovation, and trust drive long-term value. We are not just producing — we are building
+            a smarter future for agriculture.
           </p>
         </motion.div>
-        <div className="grid grid-cols-1 md:grid-cols-2  gap-10 lg:gap-32  lg:px-20">
+
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-10 lg:gap-32 lg:px-20">
+          
+          {/* Image */}
           <motion.img
             initial={{ opacity: 0, y: 100 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, ease: "easeOut" }}
             whileHover={{ scale: 1.03 }}
-            src={aboutImageTwo} alt="" className='h-auto lg:h-[700px] object-cover' />
+            src={aboutImageTwo}
+            alt=""
+            className='h-auto lg:h-[700px] object-cover'
+          />
+
+          {/* Section 1 */}
           <motion.div
             initial={{ x: 60, opacity: 0 }}
             whileInView={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.7, ease: "easeInOut" }}
-            className="lg:py-10 flex flex-col justify-center">
-            <h2 className='text-2xl md:text-4xl lg:text-7xl text-[#009B4C] font-bold mb-4 max-w-3xl'>Powering a greener future</h2>
-            <p className='text-sm md:text-lg text-gray-700 text-justify'>GreenSfera supports communities with smart, tech-driven clean energy solutions. By leveraging solar power and sustainable technology, we help reduce carbon footprints, improve access to renewable energy, and make eco-friendly living practical and achievable for everyone.</p>
+            className="lg:py-10 flex flex-col justify-center"
+          >
+            <h2 className='text-2xl md:text-4xl lg:text-7xl text-[#009B4C] font-bold mb-4 max-w-3xl'>
+              Delivering quality agricultural products
+            </h2>
+
+            <p className='text-sm md:text-lg text-gray-700 text-justify'>
+              Agronexx Nat focuses on sourcing and supplying high-quality farm produce to meet the
+              needs of individuals and businesses. Through efficient processes and trusted
+              partnerships, we ensure consistency, freshness, and value across our supply chain.
+            </p>
           </motion.div>
+
+          {/* Section 2 */}
           <motion.div
             initial={{ x: -60, opacity: 0 }}
             whileInView={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.7, ease: 'easeInOut' }}
-            className="lg:py-10 flex flex-col justify-center">
-            <h2 className='text-2xl md:text-4xl lg:text-7xl text-[#009B4C] font-bold mb-4 max-w-3xl'>Inspiring the next generation of eco-innovators</h2>
+            className="lg:py-10 flex flex-col justify-center"
+          >
+            <h2 className='text-2xl md:text-4xl lg:text-7xl text-[#009B4C] font-bold mb-4 max-w-3xl'>
+              Empowering farmers and growing markets
+            </h2>
+
             <p className='text-sm md:text-lg text-gray-700 text-justify'>
-              GreenSfera’s Youth Hub equips young people with the tools, knowledge, and mentorship to design climate-smart solutions. Through workshops, bootcamps, and eco-challenges, we empower students to lead sustainability initiatives in their communities.
+              We work closely with farmers to create better market access, fair opportunities,
+              and sustainable growth. By connecting local production to wider markets, Agronexx Nat
+              helps unlock the full potential of agriculture.
             </p>
           </motion.div>
-          <motion.img src={aboutImage}
+
+          {/* Image */}
+          <motion.img
+            src={aboutImage}
             initial={{ opacity: 0, y: 100 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, ease: "easeOut" }}
             whileHover={{ scale: 1.03 }}
-            alt="" className='h-auto lg:h-[700px] object-cover' />
+            alt=""
+            className='h-auto lg:h-[700px] object-cover'
+          />
+
         </div>
       </div>
     </div>

@@ -79,7 +79,7 @@ export default function Header() {
               <Leaf className="size-5 lg:size-10 text-[#009B4C] relative" strokeWidth={1.5} />
             </div>
             <div>
-              <h1 className="text-sm lg:text-2xl font-bold text-[#0A3B2E]">GreenSfera</h1>
+              <h1 className="text-sm lg:text-2xl font-bold text-[#0A3B2E]">Agronexx Nat</h1>
               <p  className="text-xs text-[#0A3B2E]  font-medium">Climate-Tech Solutions</p>
             </div>
           </div>
