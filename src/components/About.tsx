@@ -4,7 +4,7 @@ import aboutImageTwo from '../public/images/plant-in-hand.jpg';
 
 export default function About() {
   return (
-    <div className="bg-gray-50">
+    <div className="bg-white">
       <div className="max-w-max mx-auto px-4 py-5 lg:py-20">
         
         <motion.div
@@ -13,17 +13,21 @@ export default function About() {
           transition={{ duration: 0.8, ease: "easeInOut" }}
           className="text-center my-8 lg:my-16"
         >
-          <p className="text-sm md:text-lg max-w-4xl text-center lg:text-justify text-gray-600 font-semibold mx-auto">
-            At Agronexx Nat, we are committed to delivering high-quality agricultural products while
-            building strong connections between farms and markets. Our focus is on natural farming,
-            efficient supply chains, and reliable distribution that supports farmers, businesses,
-            and consumers.
+          <div className="inline-block mb-4">
+            <div className="bg-gradient-to-r from-[#00B4AA]/10 to-[#2C5364]/10 px-4 py-1 rounded-full">
+              <p className="text-sm text-[#00B4AA] font-semibold tracking-wide">OUR STORY</p>
+            </div>
+          </div>
+          
+          <p className="text-sm md:text-lg max-w-4xl text-center lg:text-center text-gray-600 font-medium mx-auto">
+            At Worldzenithlife, we are committed to driving sustainable development and creating 
+            lasting impact across communities worldwide. Our focus is on innovative solutions, 
+            global partnerships, and empowering local economies for a better tomorrow.
           </p>
 
-          <p className="text-sm md:text-lg max-w-4xl text-center hidden lg:flex text-gray-600 font-semibold mx-auto">
-            Our vision is simple: to grow a sustainable agricultural ecosystem where quality,
-            innovation, and trust drive long-term value. We are not just producing — we are building
-            a smarter future for agriculture.
+          <p className="text-sm md:text-lg max-w-4xl text-center lg:text-center text-gray-500 mt-4 mx-auto">
+            Our vision is simple: to build a world where sustainable growth, innovation, 
+            and trust create lasting value for generations to come.
           </p>
         </motion.div>
 
@@ -36,8 +40,8 @@ export default function About() {
             transition={{ duration: 0.7, ease: "easeOut" }}
             whileHover={{ scale: 1.03 }}
             src={aboutImageTwo}
-            alt=""
-            className='h-auto lg:h-[700px] object-cover'
+            alt="Sustainable growth"
+            className='h-auto lg:h-[700px] object-cover rounded-2xl shadow-lg'
           />
 
           {/* Section 1 */}
@@ -47,15 +51,26 @@ export default function About() {
             transition={{ duration: 0.7, ease: "easeInOut" }}
             className="lg:py-10 flex flex-col justify-center"
           >
-            <h2 className='text-2xl md:text-4xl lg:text-7xl text-[#009B4C] font-bold mb-4 max-w-3xl'>
-              Delivering quality agricultural products
+            <div className="w-12 h-1 bg-gradient-to-r from-[#00B4AA] to-[#2C5364] mb-6 rounded-full"></div>
+            <h2 className='text-2xl md:text-4xl lg:text-6xl text-[#0F2027] font-bold mb-4 max-w-3xl leading-tight'>
+              Driving global{' '}
+              <span className="bg-gradient-to-r from-[#00B4AA] to-[#2C5364] bg-clip-text text-transparent">
+                sustainable change
+              </span>
             </h2>
 
-            <p className='text-sm md:text-lg text-gray-700 text-justify'>
-              Agronexx Nat focuses on sourcing and supplying high-quality farm produce to meet the
-              needs of individuals and businesses. Through efficient processes and trusted
-              partnerships, we ensure consistency, freshness, and value across our supply chain.
+            <p className='text-sm md:text-base text-gray-600 text-justify leading-relaxed'>
+              Worldzenithlife focuses on creating innovative solutions that address global challenges 
+              while empowering local communities. Through strategic partnerships and sustainable practices, 
+              we ensure lasting impact across every initiative we undertake.
             </p>
+
+            <div className="mt-6 flex items-center space-x-2">
+              <div className="w-8 h-8 rounded-full bg-[#00B4AA]/10 flex items-center justify-center">
+                <div className="w-2 h-2 rounded-full bg-[#00B4AA]"></div>
+              </div>
+              <span className="text-sm text-gray-500">Global reach, local impact</span>
+            </div>
           </motion.div>
 
           {/* Section 2 */}
@@ -63,17 +78,28 @@ export default function About() {
             initial={{ x: -60, opacity: 0 }}
             whileInView={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.7, ease: 'easeInOut' }}
-            className="lg:py-10 flex flex-col justify-center"
+            className="lg:py-10 flex flex-col justify-center order-last md:order-none"
           >
-            <h2 className='text-2xl md:text-4xl lg:text-7xl text-[#009B4C] font-bold mb-4 max-w-3xl'>
-              Empowering farmers and growing markets
+            <div className="w-12 h-1 bg-gradient-to-r from-[#00B4AA] to-[#2C5364] mb-6 rounded-full"></div>
+            <h2 className='text-2xl md:text-4xl lg:text-6xl text-[#0F2027] font-bold mb-4 max-w-3xl leading-tight'>
+              Empowering{' '}
+              <span className="bg-gradient-to-r from-[#00B4AA] to-[#2C5364] bg-clip-text text-transparent">
+                communities worldwide
+              </span>
             </h2>
 
-            <p className='text-sm md:text-lg text-gray-700 text-justify'>
-              We work closely with farmers to create better market access, fair opportunities,
-              and sustainable growth. By connecting local production to wider markets, Agronexx Nat
-              helps unlock the full potential of agriculture.
+            <p className='text-sm md:text-base text-gray-600 text-justify leading-relaxed'>
+              We work hand-in-hand with local communities to create better opportunities, foster innovation, 
+              and drive sustainable economic growth. By connecting grassroots initiatives to global networks, 
+              Worldzenithlife helps unlock the full potential of people and places.
             </p>
+
+            <div className="mt-6 flex items-center space-x-2">
+              <div className="w-8 h-8 rounded-full bg-[#00B4AA]/10 flex items-center justify-center">
+                <div className="w-2 h-2 rounded-full bg-[#00B4AA]"></div>
+              </div>
+              <span className="text-sm text-gray-500">Building tomorrow, together</span>
+            </div>
           </motion.div>
 
           {/* Image */}
@@ -83,8 +109,8 @@ export default function About() {
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, ease: "easeOut" }}
             whileHover={{ scale: 1.03 }}
-            alt=""
-            className='h-auto lg:h-[700px] object-cover'
+            alt="Global community"
+            className='h-auto lg:h-[700px] object-cover rounded-2xl shadow-lg'
           />
 
         </div>
